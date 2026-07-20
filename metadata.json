@@ -1,0 +1,6 @@
+{
+  "name": "منصة التقديم الإلكترونية للرعاية الاجتماعية",
+  "description": "بوابة إلكترونية حديثة واحترافية للتقديم على خدمات الرعاية الاجتماعية وبطاقة كي كارد والاستعلام عن حالة الطلبات بكل سهولة وأمان.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
